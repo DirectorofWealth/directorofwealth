@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 280" fill="none">
+  <title>Beacon</title>
+  <polygon points="38,58 82,58 90,262 28,262" fill="#0D2137"/>
+  <rect x="28" y="56" width="64" height="9" rx="1" fill="#0D2137"/>
+  <polygon points="34,65 60,16 86,65" fill="#0D2137"/>
+  <rect x="56.5" y="6" width="7" height="16" rx="1.6" fill="#0D2137"/>
+  <circle cx="100" cy="106" r="52" fill="#0D2137"/>
+  <circle cx="104" cy="196" r="66" fill="#0D2137"/>
+  <circle cx="128" cy="198" r="28" fill="#F4EFE6"/>
+  <circle cx="118" cy="104" r="20" fill="#E09714"/>
+</svg>
