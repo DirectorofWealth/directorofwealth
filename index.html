@@ -1,11 +1,149 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark" class="dark" style="color-scheme: dark">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <title>directorofwealth</title>
+
+    <title>Reverence Anietie Etuk — Software Engineer | DirectorOfWealth</title>
+    <meta
+      name="description"
+      content="Reverence Anietie Etuk (DirectorOfWealth) is a full-stack software engineer in Uyo, Nigeria, building web applications with React, Node.js, Express, Go, PostgreSQL, MongoDB, Firebase, and cloud deployments."
+    />
+    <meta
+      name="keywords"
+      content="Reverence Anietie Etuk, DirectorOfWealth, software engineer, full-stack developer, React developer, Node.js, Go, Uyo, Nigeria, freelance developer"
+    />
+    <meta name="author" content="Reverence Anietie Etuk" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#0b0c0e" />
+
+    <link rel="canonical" href="%SITE_URL%/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/icons/icon-180.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <!-- Open Graph — the absolute URLs come from VITE_SITE_URL at build time. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Reverence Anietie Etuk — DirectorOfWealth" />
+    <meta
+      property="og:title"
+      content="Reverence Anietie Etuk — Software Engineer | DirectorOfWealth"
+    />
+    <meta
+      property="og:description"
+      content="Full-stack engineer building web products from Uyo, Nigeria for teams and clients worldwide. Open to full-time roles and freelance projects."
+    />
+    <meta property="og:url" content="%SITE_URL%/" />
+    <meta property="og:image" content="%SITE_URL%/images/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Reverence Anietie Etuk, full-stack software engineer"
+    />
+    <meta property="og:locale" content="en_NG" />
+
+    <!-- X / Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@DirectofWealth" />
+    <meta name="twitter:creator" content="@DirectofWealth" />
+    <meta
+      name="twitter:title"
+      content="Reverence Anietie Etuk — Software Engineer | DirectorOfWealth"
+    />
+    <meta
+      name="twitter:description"
+      content="Full-stack engineer building web products from Uyo, Nigeria for teams and clients worldwide."
+    />
+    <meta name="twitter:image" content="%SITE_URL%/images/og.jpg" />
+
+    <!-- Keep content readable if JavaScript is unavailable. -->
+    <noscript>
+      <style>
+        [data-reveal] {
+          opacity: 1 !important;
+          transform: none !important;
+        }
+      </style>
+    </noscript>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- Fetch webfonts without render-blocking; system fonts cover the gap if the host is slow. -->
+    <link
+      rel="preload"
+      as="style"
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600&family=Sora:wght@600&display=swap"
+      onload="this.onload=null;this.rel='stylesheet'"
+    />
+    <noscript>
+      <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600&family=Sora:wght@600&display=swap"
+        rel="stylesheet"
+      />
+    </noscript>
+
+    <!-- Apply the stored/system theme before paint so there is no flash. -->
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem("dow-theme");
+          var systemLight =
+            window.matchMedia &&
+            window.matchMedia("(prefers-color-scheme: light)").matches;
+          var dark = stored ? stored === "dark" : !systemLight;
+          var theme = dark ? "dark" : "light";
+          document.documentElement.dataset.theme = theme;
+          document.documentElement.classList.toggle("dark", dark);
+          document.documentElement.style.colorScheme = theme;
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute("content", dark ? "#0b0c0e" : "#faf9f6");
+        } catch (error) {
+          /* keep the dark defaults from the markup */
+        }
+      })();
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Reverence Anietie Etuk",
+        "alternateName": "DirectorOfWealth",
+        "jobTitle": "Software Engineer",
+        "description": "Full-stack software engineer building web applications.",
+        "url": "%SITE_URL%/",
+        "email": "mailto:reverencewealth005@gmail.com",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Uyo",
+          "addressRegion": "Akwa Ibom State",
+          "addressCountry": "NG"
+        },
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "University of Uyo"
+        },
+        "sameAs": [
+          "https://github.com/DirectorofWealth",
+          "https://x.com/DirectofWealth",
+          "https://web.facebook.com/wea.lth.567891"
+        ],
+        "knowsAbout": [
+          "JavaScript",
+          "React.js",
+          "Node.js",
+          "Express.js",
+          "Go",
+          "PostgreSQL",
+          "MongoDB",
+          "Firebase",
+          "AWS",
+          "Vercel",
+          "Netlify"
+        ]
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>
