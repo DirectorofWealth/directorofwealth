@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+@theme inline {
+  --color-canvas: var(--canvas);
+  --color-surface: var(--surface);
+  --color-surface-muted: var(--surface-muted);
+  --color-card: var(--card);
+  --color-card-elevated: var(--card-elevated);
+  --color-hairline: var(--hairline);
+  --color-hairline-strong: var(--hairline-strong);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-gold: var(--gold);
+  --color-gold-soft: var(--gold-soft);
+  --color-gold-text: var(--gold-text);
+  --color-gold-ink: var(--gold-ink);
+  --color-blue: var(--blue);
+  --color-emerald: var(--emerald);
+  --color-emerald-text: var(--emerald-text);
+
+  --font-sans: "Manrope", ui-sans-serif, system-ui, -apple-system, "Segoe UI",
+    sans-serif;
+  --font-display: "Sora", "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+:root {
+  --canvas: #faf9f6;
+  --surface: #ffffff;
+  --surface-muted: #f2efe9;
+  --card: #ffffff;
+  --card-elevated: #fbfaf7;
+  --hairline: #e4e0d8;
+  --hairline-strong: #d4cec2;
+  --ink: #141416;
+  --muted: #52525b;
+  --gold: #d8ab09;
+  --gold-soft: #d9b90b;
+  --gold-text: #7a5f00;
+  --gold-ink: #111111;
+  --blue: #0284c7;
+  --emerald: #059669;
+  --emerald-text: #047857;
+  --grid: rgba(20, 20, 22, 0.05);
+  --glow: rgba(234, 179, 8, 0.16); /* warm amber highlight, light mode */
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --canvas: #0b0c0e;
+  --surface: #13151a;
+  --surface-muted: #0f1115;
+  --card: #1a1d24;
+  --card-elevated: #1f232b;
+  --hairline: #262a34;
+  --hairline-strong: #363b47;
+  --ink: #f4f4f5;
+  --muted: #a1a1aa;
+  --gold: #d8ab09;
+  --gold-soft: #d9b90b;
+  --gold-text: #e3c22d;
+  --gold-ink: #0b0c0e;
+  --blue: #38bdf8;
+  --emerald: #10b981;
+  --emerald-text: #34d399;
+  --grid: rgba(244, 244, 245, 0.045);
+  --glow: rgba(245, 158, 11, 0.12); /* warm amber highlight, dark mode */
+  color-scheme: dark;
+}
+
