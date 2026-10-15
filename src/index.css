@@ -129,3 +129,331 @@
   }
 }
 
+@layer components {
+  .shell {
+    width: 100%;
+    max-width: 78rem;
+    margin-inline: auto;
+    padding-inline: 1.25rem;
+  }
+
+  @media (min-width: 640px) {
+    .shell {
+      padding-inline: 2rem;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .shell {
+      padding-inline: 2.5rem;
+    }
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    border: 1px solid transparent;
+    border-radius: 0.5rem;
+    padding: 0.5rem 1rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+    line-height: 1.25rem;
+    white-space: nowrap;
+    transition:
+      background-color 180ms ease,
+      border-color 180ms ease,
+      color 180ms ease,
+      transform 180ms ease,
+      box-shadow 180ms ease;
+  }
+
+  .btn:active {
+    transform: translateY(1px);
+  }
+
+  .btn-primary {
+    background: var(--gold);
+    color: var(--gold-ink);
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.18),
+      0 8px 24px -14px color-mix(in srgb, var(--gold) 80%, transparent);
+  }
+
+  .btn-primary:hover {
+    background: var(--gold-soft);
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.22),
+      0 12px 28px -14px color-mix(in srgb, var(--gold) 90%, transparent);
+    transform: translateY(-1px);
+  }
+
+  .btn-outline {
+    border-color: var(--hairline);
+    background: color-mix(in srgb, var(--surface) 60%, transparent);
+    color: var(--ink);
+  }
+
+  .btn-outline:hover {
+    border-color: color-mix(in srgb, var(--gold) 46%, var(--hairline));
+    background: var(--surface);
+    transform: translateY(-1px);
+  }
+
+  .btn-quiet {
+    color: var(--muted);
+    background: transparent;
+  }
+
+  .btn-quiet:hover {
+    color: var(--ink);
+    background: color-mix(in srgb, var(--surface) 70%, transparent);
+  }
+
+  .icon-btn {
+    display: inline-flex;
+    width: 2.25rem;
+    height: 2.25rem;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--hairline);
+    border-radius: 0.5rem;
+    background: color-mix(in srgb, var(--surface) 55%, transparent);
+    color: var(--muted);
+    transition:
+      color 180ms ease,
+      border-color 180ms ease,
+      background-color 180ms ease;
+  }
+
+  .icon-btn:hover {
+    border-color: color-mix(in srgb, var(--gold) 42%, var(--hairline));
+    background: var(--surface);
+    color: var(--ink);
+  }
+
+  .mono-label {
+    font-family: var(--font-mono);
+    font-size: 0.6875rem;
+    font-weight: 500;
+    letter-spacing: 0.16em;
+    line-height: 1.2;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  .gold-label {
+    color: var(--gold-text);
+  }
+
+  .chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.375rem;
+    border: 1px solid var(--hairline);
+    border-radius: 999px;
+    background: color-mix(in srgb, var(--surface) 55%, transparent);
+    padding: 0.3rem 0.65rem;
+    font-family: var(--font-mono);
+    font-size: 0.6875rem;
+    line-height: 1.1;
+    letter-spacing: 0.015em;
+    color: var(--muted);
+    white-space: nowrap;
+  }
+
+  .chip-gold {
+    border-color: color-mix(in srgb, var(--gold) 34%, var(--hairline));
+    background: color-mix(in srgb, var(--gold) 8%, transparent);
+    color: var(--gold-text);
+  }
+
+  .chip-blue {
+    border-color: color-mix(in srgb, var(--blue) 30%, var(--hairline));
+    background: color-mix(in srgb, var(--blue) 7%, transparent);
+    color: var(--blue);
+  }
+
+  .chip-emerald {
+    border-color: color-mix(in srgb, var(--emerald) 30%, var(--hairline));
+    background: color-mix(in srgb, var(--emerald) 7%, transparent);
+    color: var(--emerald);
+  }
+
+  .card {
+    border: 1px solid var(--hairline);
+    border-radius: 1rem;
+    background: var(--card);
+  }
+
+  .card-hover {
+    transition:
+      border-color 260ms ease,
+      box-shadow 260ms ease,
+      transform 260ms ease;
+  }
+
+  .card-hover:hover {
+    border-color: color-mix(in srgb, var(--gold) 36%, var(--hairline));
+    box-shadow: 0 24px 60px -42px rgba(0, 0, 0, 0.55);
+    transform: translateY(-3px);
+  }
+
+  .field {
+    width: 100%;
+    border: 1px solid var(--hairline);
+    border-radius: 0.5rem;
+    background: color-mix(in srgb, var(--canvas) 55%, var(--surface));
+    padding: 0.65rem 0.8rem;
+    font-size: 0.875rem;
+    line-height: 1.5;
+    color: var(--ink);
+    transition:
+      border-color 180ms ease,
+      box-shadow 180ms ease,
+      background-color 180ms ease;
+  }
+
+  .field::placeholder {
+    color: color-mix(in srgb, var(--muted) 72%, transparent);
+  }
+
+  .field:focus {
+    border-color: color-mix(in srgb, var(--gold) 55%, var(--hairline));
+    background: var(--surface);
+    box-shadow: 0 0 0 3px color-mix(in srgb, var(--gold) 13%, transparent);
+    outline: none;
+  }
+
+  .nav-link {
+    position: relative;
+    padding-block: 0.25rem;
+    color: var(--muted);
+    transition: color 180ms ease;
+  }
+
+  .nav-link:hover {
+    color: var(--ink);
+  }
+
+  .nav-link.is-active {
+    color: var(--ink);
+  }
+
+  .nav-link.is-active::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: -1.42rem;
+    left: 0;
+    height: 1px;
+    background: var(--gold);
+  }
+
+  .footer-wordmark::before {
+    content: "DirectorOfWealth";
+  }
+
+  .hairline-top {
+    border-top: 1px solid var(--hairline);
+  }
+
+  .hairline-bottom {
+    border-bottom: 1px solid var(--hairline);
+  }
+}
+
+@layer utilities {
+  .bg-grid {
+    background-image:
+      linear-gradient(to right, var(--grid) 1px, transparent 1px),
+      linear-gradient(to bottom, var(--grid) 1px, transparent 1px);
+    background-size: 64px 64px;
+  }
+
+  .bg-dots {
+    background-image: radial-gradient(var(--grid) 1px, transparent 1px);
+    background-size: 20px 20px;
+  }
+
+  .mask-fade-x {
+    -webkit-mask-image: linear-gradient(
+      to right,
+      transparent,
+      black 7%,
+      black 93%,
+      transparent
+    );
+    mask-image: linear-gradient(
+      to right,
+      transparent,
+      black 7%,
+      black 93%,
+      transparent
+    );
+  }
+
+  .text-gradient-gold {
+    background: linear-gradient(
+      105deg,
+      var(--gold-text) 0%,
+      var(--gold) 48%,
+      var(--gold-soft) 100%
+    );
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+  }
+
+  [data-theme="dark"] .text-gradient-gold {
+    background: linear-gradient(
+      105deg,
+      var(--gold-soft) 0%,
+      #f0d264 50%,
+      var(--gold) 100%
+    );
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+  }
+
+  .gold-rule {
+    height: 1px;
+    background: linear-gradient(90deg, var(--gold), transparent 78%);
+  }
+
+  .hero-glow {
+    background:
+      radial-gradient(
+        ellipse 50% 46% at 72% 28%,
+        var(--glow),
+        transparent 72%
+      ),
+      radial-gradient(
+        ellipse 38% 40% at 12% 18%,
+        color-mix(in srgb, var(--blue) 8%, transparent),
+        transparent 74%
+      );
+  }
+
+  .nav-blur {
+    background: color-mix(in srgb, var(--canvas) 80%, transparent);
+    -webkit-backdrop-filter: blur(18px) saturate(150%);
+    backdrop-filter: blur(18px) saturate(150%);
+  }
+
+  .status-dot {
+    position: relative;
+    display: inline-block;
+    width: 0.4375rem;
+    height: 0.4375rem;
+    flex-shrink: 0;
+    border-radius: 999px;
+    background: var(--emerald);
+    box-shadow: 0 0 0 0 color-mix(in srgb, var(--emerald) 45%, transparent);
+    animation: status-pulse 2.4s ease-out infinite;
+  }
+}
+
