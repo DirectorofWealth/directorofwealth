@@ -1,3 +1,4 @@
+import { ArrowDownRight, ArrowUpRight } from "lucide-react";
 import { SITE } from "../data/site";
 
 const INDEX = [
@@ -20,7 +21,10 @@ export default function Hero() {
       <div aria-hidden="true" className="hero-glow absolute inset-0" />
 
       <div className="shell relative">
-        <dl className="grid grid-cols-2 gap-x-6 gap-y-4 border-b border-hairline pb-5 sm:grid-cols-3 lg:grid-cols-5">
+        <dl
+          className="grid grid-cols-2 gap-x-6 gap-y-4 border-b border-hairline pb-5 sm:grid-cols-3 lg:grid-cols-5"
+          data-reveal
+        >
           {INDEX.map((item) => (
             <div key={item.label}>
               <dt className="mono-label text-[9px]">{item.label}</dt>
@@ -36,10 +40,49 @@ export default function Hero() {
           </div>
         </dl>
 
-        <h1 className="mt-12 max-w-[16ch] text-[clamp(2.8rem,8.4vw,6rem)] font-semibold leading-[0.94] tracking-[-0.05em] text-ink">
+        <h1
+          className="mt-12 max-w-[16ch] text-[clamp(2.8rem,8.4vw,6rem)] font-semibold leading-[0.94] tracking-[-0.05em] text-ink"
+          data-reveal
+          style={{ transitionDelay: "80ms" }}
+        >
           <span className="sr-only">{SITE.name} — </span>I build the interface,
           the API, and <span className="text-gradient-gold">the deploy.</span>
         </h1>
+
+        <div
+          className="mt-10 grid gap-8 border-t border-hairline pt-8 md:grid-cols-[minmax(0,1.35fr)_minmax(0,0.65fr)] md:items-end md:gap-12"
+          data-reveal
+          style={{ transitionDelay: "150ms" }}
+        >
+          <p className="max-w-2xl text-[15px] leading-7 text-muted sm:text-base">
+            Reverence is a full-stack engineer in Uyo, Nigeria. I work on the
+            parts a product needs to stay standing: a React interface, a Node or
+            Go API, the data model underneath, and the deploy that puts it in
+            front of people.
+          </p>
+
+          <div className="flex flex-wrap gap-2.5 md:justify-self-end">
+            <a href="#projects" className="btn btn-primary">
+              See selected work
+              <ArrowDownRight size={15} strokeWidth={2} />
+            </a>
+            <a href="#about" className="btn btn-outline">
+              Read the background
+              <ArrowUpRight size={15} strokeWidth={2} />
+            </a>
+          </div>
+        </div>
+
+        <div
+          className="mt-12 flex flex-wrap items-center justify-between gap-3 pt-1"
+          data-reveal
+          style={{ transitionDelay: "220ms" }}
+        >
+          <span className="mono-label text-[9px]">Scroll to explore</span>
+          <span className="font-mono text-[10px] uppercase tracking-[0.12em] text-muted">
+            03 shipped products · 2026
+          </span>
+        </div>
       </div>
     </section>
   );
