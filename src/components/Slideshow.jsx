@@ -70,7 +70,7 @@ export default function Slideshow() {
       <div className="shell">
         <div className="flex flex-wrap items-end justify-between gap-4" data-reveal>
           <div>
-            <p className="mono-label gold-label text-[9px]">Reel — featured work</p>
+            <p className="mono-label gold-label text-[9px]">Slideshow — featured work</p>
             <h2
               id="slideshow-heading"
               className="mt-2 text-xl font-semibold tracking-[-0.03em] text-ink sm:text-2xl"
@@ -110,7 +110,7 @@ export default function Slideshow() {
               type="button"
               onClick={() => setPlaying((value) => !value)}
               className="icon-btn h-8 w-8"
-              aria-label={playing ? "Pause the reel" : "Play the reel"}
+              aria-label={playing ? "Pause the slideshow" : "Play the slideshow"}
             >
               {playing ? <Pause size={13} /> : <Play size={13} />}
             </button>
@@ -151,7 +151,7 @@ export default function Slideshow() {
               {domain}
             </span>
             <span className="ml-auto shrink-0 font-mono text-[9px] uppercase tracking-[0.14em] text-muted">
-              Reel / {project.id}
+              Slide / {project.id}
             </span>
           </div>
 
