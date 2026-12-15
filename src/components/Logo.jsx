@@ -31,7 +31,7 @@ export default function Logo({ className = "", compact = false }) {
       {!compact && (
         <span className="flex min-w-0 flex-col leading-none">
           <span className="font-display text-[15px] font-semibold tracking-[-0.03em] text-ink">
-            Reverence
+            Reverence Anietie Etuk
           </span>
           <span className="mt-1 font-mono text-[8.5px] font-medium uppercase tracking-[0.2em] text-muted">
             DirectorOfWealth

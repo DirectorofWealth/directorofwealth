@@ -58,9 +58,9 @@ export default function Footer() {
           </div>
         </div>
 
-        <p className="mt-5 text-center font-mono text-[9px] uppercase tracking-[0.12em] text-muted">
+        {/* <p className="mt-5 text-center font-mono text-[9px] uppercase tracking-[0.12em] text-muted">
           Built with React, Tailwind CSS &amp; Vite
-        </p>
+        </p> */}
       </div>
 
       <span
