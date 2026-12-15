@@ -73,7 +73,7 @@ export default function Slideshow() {
               id="slideshow-heading"
               className="mt-2 text-xl font-semibold tracking-[-0.03em] text-ink sm:text-2xl"
             >
-              A closer look at the three builds.
+              A closer look at the work.
             </h2>
           </div>
 

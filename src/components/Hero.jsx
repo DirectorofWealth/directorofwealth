@@ -80,7 +80,7 @@ export default function Hero() {
         >
           <span className="mono-label text-[9px]">Scroll to explore</span>
           <span className="font-mono text-[10px] uppercase tracking-[0.12em] text-muted">
-            03 shipped products · 2026
+            Shipped products
           </span>
         </div>
       </div>
