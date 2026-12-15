@@ -19,11 +19,11 @@ export default function Projects() {
           data-reveal
         >
           <h2 className="max-w-2xl text-3xl font-semibold leading-[1.08] text-ink sm:text-4xl lg:text-[2.7rem]">
-            Three builds,{" "}
+            Selected builds,{" "}
             <span className="text-gradient-gold">live and linked.</span>
           </h2>
           <p className="max-w-md text-sm leading-6 text-muted md:justify-self-end">
-            Beacon, Nspire, and Haze. Open the deployed app, or read the source
+            Open any product to explore the deployed app, or read the source
             behind it.
           </p>
         </div>
