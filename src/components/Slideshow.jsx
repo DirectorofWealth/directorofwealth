@@ -17,14 +17,12 @@ export default function Slideshow() {
       typeof window === "undefined" ||
       !window.matchMedia("(prefers-reduced-motion: reduce)").matches,
   );
-  const [hovered, setHovered] = useState(false);
-  const [focused, setFocused] = useState(false);
   const [announcement, setAnnouncement] = useState("");
   const [inView, setInView] = useState(true);
   const frameRef = useRef(null);
   const project = PROJECTS[active];
   const domain = new URL(project.liveUrl).hostname;
-  const paused = !playing || hovered || focused || !inView;
+  const paused = !playing || !inView;
 
   useEffect(() => {
     const query = window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -123,12 +121,6 @@ export default function Slideshow() {
           role="group"
           aria-roledescription="carousel"
           aria-label="Featured work"
-          onMouseEnter={() => setHovered(true)}
-          onMouseLeave={() => setHovered(false)}
-          onFocusCapture={() => setFocused(true)}
-          onBlurCapture={(event) => {
-            if (!event.currentTarget.contains(event.relatedTarget)) setFocused(false);
-          }}
           onKeyDown={(event) => {
             if (event.key === "ArrowLeft") {
               event.preventDefault();
@@ -227,7 +219,7 @@ export default function Slideshow() {
 
         <div className="mt-4 flex items-center justify-end">
           <span className="mono-label text-[9px]">
-            {playing ? "Auto-playing · pauses on hover" : "Paused"}
+            {paused ? "Paused" : "Auto-playing"}
           </span>
         </div>
       </div>
