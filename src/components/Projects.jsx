@@ -56,15 +56,10 @@ export default function Projects() {
                     </span>
                   </div>
 
-                  <div className="relative aspect-[16/10] overflow-hidden bg-black">
-                    <img
-                      src={project.image}
-                      alt=""
-                      aria-hidden="true"
-                      loading="lazy"
-                      decoding="async"
-                      className="absolute inset-0 h-full w-full scale-110 object-cover opacity-35 blur-2xl"
-                    />
+                  <div
+                    className="media-stage relative aspect-[16/10] overflow-hidden"
+                    data-accent={project.accent}
+                  >
                     <img
                       src={project.image}
                       alt={`${project.name} — ${project.kicker} interface`}
