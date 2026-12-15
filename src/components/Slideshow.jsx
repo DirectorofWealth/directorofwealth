@@ -147,7 +147,10 @@ export default function Slideshow() {
             </span>
           </div>
 
-          <div className="relative aspect-[16/11] overflow-hidden bg-black sm:aspect-[2/1]">
+          <div
+            className="media-stage relative aspect-[16/11] overflow-hidden sm:aspect-[2/1]"
+            data-accent={project.accent}
+          >
             {PROJECTS.map((item, index) => {
               const isActive = index === active;
               return (
@@ -160,14 +163,6 @@ export default function Slideshow() {
                     isActive ? "opacity-100" : "pointer-events-none opacity-0"
                   }`}
                 >
-                  <img
-                    src={item.image}
-                    alt=""
-                    aria-hidden="true"
-                    loading={index === 0 ? "eager" : "lazy"}
-                    decoding="async"
-                    className="absolute inset-0 h-full w-full scale-110 object-cover opacity-35 blur-2xl"
-                  />
                   <img
                     src={item.image}
                     alt={`${item.name} — ${item.kicker} interface`}

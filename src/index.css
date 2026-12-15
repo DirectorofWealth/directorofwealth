@@ -301,6 +301,35 @@
     transform: translateY(-3px);
   }
 
+  .media-stage {
+    --stage-accent: var(--gold);
+    background-color: var(--surface-muted);
+    background-image:
+      radial-gradient(
+        90% 120% at 12% 0%,
+        color-mix(in srgb, var(--stage-accent) 26%, transparent),
+        transparent 62%
+      ),
+      radial-gradient(
+        75% 95% at 100% 100%,
+        color-mix(in srgb, var(--blue) 14%, transparent),
+        transparent 68%
+      ),
+      linear-gradient(
+        140deg,
+        color-mix(in srgb, var(--stage-accent) 11%, var(--surface)),
+        color-mix(in srgb, var(--stage-accent) 4%, var(--canvas))
+      );
+  }
+
+  .media-stage[data-accent="blue"] {
+    --stage-accent: var(--blue);
+  }
+
+  .media-stage[data-accent="emerald"] {
+    --stage-accent: var(--emerald);
+  }
+
   .field {
     width: 100%;
     border: 1px solid var(--hairline);
