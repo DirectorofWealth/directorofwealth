@@ -2,7 +2,7 @@
 
 A deployment-ready full-stack developer portfolio for **Reverence Anietie Etuk** (`DirectorOfWealth`), built with **React, JavaScript, Tailwind CSS, and Vite**.
 
-The site is a single-page experience with an editorial hero, a featured-work reel, and hash section navigation (`#home`, `#about`, `#stack`, `#experience`, `#projects`, `#contact`). It also includes dark/light themes, a `⌘K` quick-jump palette, live WAT clock, resume placeholder, and a contact form that falls back to email.
+The site is a single-page experience with an editorial hero, a featured-work slideshow, and hash section navigation (`#home`, `#about`, `#stack`, `#experience`, `#projects`, `#contact`). It also includes dark/light themes, a `⌘K` quick-jump palette, live WAT clock, resume placeholder, and a contact form that falls back to email.
 
 ## Run locally
 
@@ -44,14 +44,14 @@ Set `VITE_SITE_URL` to your production URL before building so the canonical, Ope
 | Navigation (Home, Background → About/Stack/Experience, Projects, Contact) | `src/data/site.js` (`NAV`, `BACKGROUND_LINKS`) |
 | Tech stack groups | `src/data/site.js` (`STACK_GROUPS`) |
 | About bio, Now, focus | `src/data/site.js` (`NOW`, `FOCUS`) |
-| Experience timeline and education | `src/data/site.js` (`EXPERIENCE`, `EDUCATION`) |
+| Experience timeline | `src/data/site.js` (`EXPERIENCE`) |
 | Social links | `src/data/site.js` (`SOCIALS`) |
 | Metadata, OpenGraph, favicon, JSON-LD | `index.html`, `public/favicon.svg`, `public/images/og.jpg`, `VITE_SITE_URL` |
 | Theme behavior | `src/hooks/useTheme.js` and the no-flash script in `index.html` |
 
 ### Project content
 
-The three cards use the live products, their real screenshots, and tags checked against each repository:
+The project cards use the live products, their real screenshots, and tags checked against each repository:
 
 1. **Beacon** — community safety platform · `https://beacon-watch.netlify.app/` · [repo](https://github.com/DirectorofWealth/Beacon.git)
 2. **Nspire** — quote machine on React and DummyJSON · `https://nspire-zeta.vercel.app/` · [repo](https://github.com/DirectorofWealth/Nspire.git)
@@ -72,10 +72,10 @@ cp .env.example .env
 
 ## Theme and accessibility
 
-- Dark is the designed look: with no saved choice the site uses the OS `prefers-color-scheme`, falling back to dark when that is unavailable.
+- Dark is the default theme on every visit, regardless of OS color preference. A saved choice in `localStorage` overrides it.
 - The toggle persists the choice under `dow-theme` in `localStorage` and applies it before paint to avoid a theme flash.
 - Navigation includes a skip link, visible focus states, reduced-motion handling, and a keyboard-accessible command palette (`⌘K` / `Ctrl+K`, or `/` outside form fields).
-- The featured-work reel pauses on hover or focus, pauses off-screen, has prev/next and play/pause controls, and starts paused when the visitor prefers reduced motion.
+- The featured-work slideshow does not pause on hover or focus; it pauses through its play/pause control or while off-screen, has prev/next controls, and starts paused when the visitor prefers reduced motion. Screenshot letterboxing uses a theme-aware gradient stage instead of a blurred copy.
 - The palette follows the combobox/listbox pattern, traps Tab inside the dialog, and restores focus to the trigger on close.
 - Copy actions announce their result through a polite live region, and form status messages are announced as well.
 
