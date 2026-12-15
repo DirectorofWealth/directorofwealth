@@ -83,19 +83,17 @@
       />
     </noscript>
 
-    <!-- Apply the stored/system theme before paint so there is no flash. -->
+    <!-- Apply the cached theme before paint; dark is the default. -->
     <script>
       (function () {
         try {
           var stored = localStorage.getItem("dow-theme");
-          var systemLight =
-            window.matchMedia &&
-            window.matchMedia("(prefers-color-scheme: light)").matches;
-          var dark = stored ? stored === "dark" : !systemLight;
-          var theme = dark ? "dark" : "light";
-          document.documentElement.dataset.theme = theme;
-          document.documentElement.classList.toggle("dark", dark);
-          document.documentElement.style.colorScheme = theme;
+          var theme = stored === "light" ? "light" : "dark";
+          var dark = theme === "dark";
+          var root = document.documentElement;
+          root.dataset.theme = theme;
+          root.classList.toggle("dark", dark);
+          root.style.colorScheme = theme;
           var meta = document.querySelector('meta[name="theme-color"]');
           if (meta) meta.setAttribute("content", dark ? "#0b0c0e" : "#faf9f6");
         } catch (error) {
