@@ -225,26 +225,7 @@ export default function Slideshow() {
           </p>
         </div>
 
-        <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
-          <div className="flex items-center gap-1">
-            {PROJECTS.map((item, index) => (
-              <button
-                key={item.name}
-                type="button"
-                onClick={() => goTo(index)}
-                aria-label={`Show ${item.name}`}
-                aria-current={index === active ? "true" : undefined}
-                className={`rounded-md px-2 py-1 font-mono text-[10px] uppercase tracking-[0.12em] transition-colors ${
-                  index === active
-                    ? "bg-gold text-gold-ink"
-                    : "text-muted hover:text-ink"
-                }`}
-              >
-                {String(index + 1).padStart(2, "0")} {item.name}
-              </button>
-            ))}
-          </div>
-
+        <div className="mt-4 flex items-center justify-end">
           <span className="mono-label text-[9px]">
             {playing ? "Auto-playing · pauses on hover" : "Paused"}
           </span>
