@@ -20,7 +20,7 @@ Full-stack engineer who takes web products from the first interface to the live 
 ### Independent Full-Stack Engineer
 **Freelance & personal products** · Present · Remote
 
-I scope, build, and ship independent products end to end.
+I scope, design, build, and ship products / systems end to end.
 
 - Built Beacon's incident reporting, patrol dashboard, and alert broadcast flows on React against a role-aware REST API.
 - Built Nspire's quote browsing and feature-one-quote interaction on React and DummyJSON.
