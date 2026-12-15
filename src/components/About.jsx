@@ -1,4 +1,4 @@
-import { FOCUS, NOW, SITE } from "../data/site";
+import { EDUCATION, FOCUS, NOW, SITE } from "../data/site";
 import Portrait from "./Portrait";
 import SectionHeader from "./SectionHeader";
 
@@ -40,6 +40,19 @@ export default function About() {
             </p>
 
             <div className="mt-10 border-t border-hairline pt-6">
+              <div className="flex flex-wrap items-baseline justify-between gap-2">
+                <p className="mono-label gold-label text-[9px]">Education</p>
+                <span className="font-mono text-[10px] uppercase tracking-[0.12em] text-muted">
+                  {EDUCATION.location}
+                </span>
+              </div>
+              <p className="mt-3 max-w-2xl text-sm leading-7 text-ink">
+                {EDUCATION.degree} ·{" "}
+                <span className="text-muted">{EDUCATION.school}</span>
+              </p>
+            </div>
+
+            <div className="mt-6 border-t border-hairline pt-6">
               <div className="flex flex-wrap items-baseline justify-between gap-2">
                 <p className="mono-label gold-label text-[9px]">{NOW.label}</p>
                 <span className="font-mono text-[10px] uppercase tracking-[0.12em] text-muted">

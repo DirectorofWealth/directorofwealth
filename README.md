@@ -45,6 +45,7 @@ Set `VITE_SITE_URL` to your production URL before building so the canonical, Ope
 | Tech stack groups | `src/data/site.js` (`STACK_GROUPS`) |
 | About bio, Now, focus | `src/data/site.js` (`NOW`, `FOCUS`) |
 | Experience timeline | `src/data/site.js` (`EXPERIENCE`) |
+| Education entry | `src/data/site.js` (`EDUCATION`) |
 | Social links | `src/data/site.js` (`SOCIALS`) |
 | Metadata, OpenGraph, favicon, JSON-LD | `index.html`, `public/favicon.svg`, `public/images/og.jpg`, `VITE_SITE_URL` |
 | Theme behavior | `src/hooks/useTheme.js` and the no-flash script in `index.html` |

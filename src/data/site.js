@@ -170,6 +170,12 @@ export const EXPERIENCE = [
   },
 ];
 
+export const EDUCATION = {
+  degree: "B.Sc. Computer Science",
+  school: "University of Uyo",
+  location: "Uyo, Akwa Ibom State, Nigeria",
+};
+
 export const NOW = {
   label: "Now",
   date: "December 2026",
