@@ -12,10 +12,10 @@ export default function Experience() {
           label="Experience"
           title={
             <>
-              A short <span className="text-gradient-gold">timeline.</span>
+              A working <span className="text-gradient-gold">history.</span>
             </>
           }
-          description="Two roles and a degree, in the order they happened. The projects on this page came out of the first one."
+          description="Independent product work and an internship at Rad5 Tech Hub. The projects on this page came out of that work."
         />
 
         <ol className="mt-10">
