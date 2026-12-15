@@ -1,23 +1,7 @@
-import { EDUCATION, EXPERIENCE } from "../data/site";
+import { EXPERIENCE } from "../data/site";
 import SectionHeader from "./SectionHeader";
 
-const ENTRIES = [
-  ...EXPERIENCE.map((entry) => ({ ...entry, kind: "role" })),
-  {
-    id: "03",
-    role: EDUCATION.degree,
-    org: EDUCATION.school,
-    period: "Completed",
-    status: "Completed",
-    type: "Education",
-    location: EDUCATION.location,
-    summary:
-      "A computer science foundation — data structures, algorithms, databases, and the system design behind the products on this page.",
-    bullets: [],
-    tags: [],
-    kind: "education",
-  },
-];
+const ENTRIES = EXPERIENCE;
 
 export default function Experience() {
   return (
@@ -80,7 +64,7 @@ export default function Experience() {
                     {entry.role}
                   </h3>
                   <p className="mt-1 text-sm font-medium text-gold-text">
-                    {entry.kind === "education" ? entry.org : `at ${entry.org}`}
+                    at {entry.org}
                   </p>
                   <p className="mt-3 max-w-2xl text-sm leading-6 text-muted">
                     {entry.summary}
