@@ -469,7 +469,7 @@
   }
 }
 
-@keyframes reel-progress {
+@keyframes slideshow-progress {
   from {
     transform: scaleX(0);
   }
@@ -478,8 +478,8 @@
   }
 }
 
-.reel-progress {
-  animation: reel-progress 6s linear forwards;
+.slideshow-progress {
+  animation: slideshow-progress 6s linear forwards;
 }
 
 @keyframes fade-in {

@@ -12,7 +12,7 @@ import Footer from "./components/Footer";
 import Hero from "./components/Hero";
 import Navbar from "./components/Navbar";
 import Projects from "./components/Projects";
-import Reel from "./components/Reel";
+import Slideshow from "./components/Slideshow";
 import ScrollProgress from "./components/ScrollProgress";
 import Stack from "./components/Stack";
 
@@ -89,7 +89,7 @@ export default function App() {
 
       <main id="main" tabIndex={-1}>
         <Hero />
-        <Reel />
+        <Slideshow />
         <About />
         <Stack />
         <Experience />

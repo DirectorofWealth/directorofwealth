@@ -10,7 +10,7 @@ import { PROJECTS } from "../data/site";
 
 const AUTO_MS = 6000;
 
-export default function Reel() {
+export default function Slideshow() {
   const [active, setActive] = useState(0);
   const [playing, setPlaying] = useState(
     () =>
@@ -64,7 +64,7 @@ export default function Reel() {
 
   return (
     <section
-      aria-labelledby="reel-heading"
+      aria-labelledby="slideshow-heading"
       className="relative border-y border-hairline bg-surface/25 py-10 sm:py-12"
     >
       <div className="shell">
@@ -72,7 +72,7 @@ export default function Reel() {
           <div>
             <p className="mono-label gold-label text-[9px]">Reel — featured work</p>
             <h2
-              id="reel-heading"
+              id="slideshow-heading"
               className="mt-2 text-xl font-semibold tracking-[-0.03em] text-ink sm:text-2xl"
             >
               A closer look at the three builds.
@@ -193,7 +193,7 @@ export default function Reel() {
               <span
                 key={active}
                 aria-hidden="true"
-                className="reel-progress absolute inset-x-0 bottom-0 z-10 h-0.5 origin-left bg-gold"
+                className="slideshow-progress absolute inset-x-0 bottom-0 z-10 h-0.5 origin-left bg-gold"
               />
             )}
           </div>
