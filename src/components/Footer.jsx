@@ -2,12 +2,13 @@ import { Clock, MapPin } from "lucide-react";
 import { NAV } from "../data/site";
 import LocalClock from "./LocalClock";
 import Logo from "./Logo";
+import SocialLinks from "./SocialLinks";
 
 export default function Footer() {
   return (
     <footer className="relative overflow-hidden border-t border-hairline bg-surface/25">
       <div className="shell relative py-12">
-        <div className="grid gap-10 md:grid-cols-[1.4fr_1fr]">
+        <div className="grid gap-10 md:grid-cols-[1.4fr_1fr_0.9fr]">
           <div>
             <Logo />
             <p className="mt-4 max-w-xs text-sm leading-6 text-muted">
@@ -29,6 +30,11 @@ export default function Footer() {
                 </a>
               ))}
             </nav>
+          </div>
+
+          <div>
+            <p className="mono-label gold-label text-[9px]">Elsewhere</p>
+            <SocialLinks variant="footer" className="mt-3" />
           </div>
         </div>
 

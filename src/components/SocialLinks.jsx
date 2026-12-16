@@ -9,6 +9,32 @@ const ICONS = {
 };
 
 export default function SocialLinks({ variant = "icons", className = "" }) {
+  if (variant === "footer") {
+    return (
+      <div className={`flex flex-col gap-2.5 ${className}`}>
+        {SOCIALS.map((social) => {
+          const Icon = ICONS[social.icon];
+          return (
+            <a
+              key={social.label}
+              href={social.href}
+              target="_blank"
+              rel="noreferrer"
+              aria-label={`${social.label} — ${social.handle}`}
+              className="group inline-flex items-center gap-2 text-sm text-muted transition-colors hover:text-ink"
+            >
+              <Icon
+                size={14}
+                className="shrink-0 text-muted transition-colors group-hover:text-gold-text"
+              />
+              <span>{social.label}</span>
+            </a>
+          );
+        })}
+      </div>
+    );
+  }
+
   if (variant === "rows") {
     return (
       <div className={`grid gap-2.5 ${className}`}>
