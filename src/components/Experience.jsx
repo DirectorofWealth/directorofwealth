@@ -1,4 +1,5 @@
-import { EXPERIENCE } from "../data/site";
+import { Download } from "lucide-react";
+import { EXPERIENCE, SITE } from "../data/site";
 import SectionHeader from "./SectionHeader";
 
 const ENTRIES = EXPERIENCE;
@@ -15,8 +16,20 @@ export default function Experience() {
               A working <span className="text-gradient-gold">history.</span>
             </>
           }
-          description="Independent product work and an internship at Rad5 Tech Hub. The projects on this page came out of that work."
+          description="Independent product work and a software engineering internship at Rad5 Tech Hub. The projects featured on this page grew out of that work."
         />
+
+        <div className="mt-6 flex justify-end" data-reveal>
+          <a
+            href={SITE.resumeUrl}
+            target="_blank"
+            rel="noreferrer"
+            className="btn btn-outline"
+          >
+            <Download size={15} strokeWidth={2} />
+            Download résumé
+          </a>
+        </div>
 
         <ol className="mt-10">
           {ENTRIES.map((entry, index) => {

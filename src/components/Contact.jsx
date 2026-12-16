@@ -89,9 +89,9 @@ export default function Contact() {
   };
 
   const statusMessage = {
-    success: "Message sent. Thanks—I'll get back to you soon.",
+    success: "Message sent. Thank you — I'll get back to you soon.",
     mailto: "Your email app should open with the message ready to send.",
-    error: `Something went wrong. Email me directly at ${SITE.email}.`,
+    error: `Something went wrong. Please email me directly at ${SITE.email}.`,
   }[status];
 
   return (
@@ -111,7 +111,7 @@ export default function Contact() {
               <span className="text-gradient-gold">team to join?</span>
             </>
           }
-          description="I'm available for full-time software engineering roles and freelance/client projects. Tell me what you're working on."
+          description="I'm available for full-time software engineering roles and freelance projects. Tell me what you're working on, and I'll get back to you soon."
         />
 
         <div className="mt-10 grid gap-6 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-10">
@@ -166,7 +166,7 @@ export default function Contact() {
             <div className="rounded-xl border border-hairline bg-surface/40 p-5">
               <p className="mono-label text-[9px] gold-label">Elsewhere</p>
               <p className="mt-2 text-sm leading-6 text-muted">
-                Or reach me on GitHub, X, or Facebook.
+                You can also reach me on GitHub, X, or Facebook.
               </p>
               <SocialLinks variant="rows" className="mt-3.5" />
             </div>
@@ -264,8 +264,8 @@ export default function Contact() {
             <div className="mt-4 flex flex-col gap-3 border-t border-hairline pt-4 sm:flex-row sm:items-center sm:justify-between">
               <p className="max-w-[18rem] text-[11px] leading-5 text-muted">
                 {SITE.contactEndpoint
-                  ? "Your message is sent directly from this page."
-                  : "This form opens your email app with the message prefilled. Prefer direct? Copy the email above."}
+                  ? "Your message will be sent directly from this page."
+                  : "This form opens your email app with the message prefilled. Prefer direct contact? Copy the email address above."}
               </p>
               <button
                 type="submit"

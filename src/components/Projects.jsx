@@ -19,12 +19,12 @@ export default function Projects() {
           data-reveal
         >
           <h2 className="max-w-2xl text-3xl font-semibold leading-[1.08] text-ink sm:text-4xl lg:text-[2.7rem]">
-            Selected builds,{" "}
+            Selected projects,{" "}
             <span className="text-gradient-gold">live and linked.</span>
           </h2>
           <p className="max-w-md text-sm leading-6 text-muted md:justify-self-end">
-            Open any product to explore the deployed app, or read the source
-            behind it.
+            Open any project to explore the deployed app, or read the source
+            code behind it.
           </p>
         </div>
 
@@ -106,6 +106,7 @@ export default function Projects() {
                       href={project.repoUrl}
                       target="_blank"
                       rel="noreferrer"
+                      aria-label={`${project.name} source code on GitHub`}
                       className="inline-flex items-center gap-1.5 text-sm text-muted transition-colors hover:text-ink"
                     >
                       <GitHubIcon size={14} />

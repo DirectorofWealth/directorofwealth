@@ -10,8 +10,8 @@ export const SITE = {
   timeZone: "Africa/Lagos",
   timeZoneLabel: "WAT",
   email: CONTACT_EMAIL,
-  availability: "Open to Full-Time Roles & Freelance",
-  availabilityShort: "Full-time & freelance",
+  availability: "Open to full-time roles and freelance projects",
+  availabilityShort: "Full-time roles & freelance projects",
   siteUrl: import.meta.env.VITE_SITE_URL || "https://directorofwealth.vercel.app",
   resumeUrl: import.meta.env.VITE_RESUME_URL || "/resume-placeholder.pdf",
   contactEndpoint:
@@ -56,8 +56,8 @@ export const PROJECTS = [
     repoUrl: "https://github.com/DirectorofWealth/Beacon.git",
     image: "/images/project_screenshots/beacon.png",
     summary:
-      "A community safety platform connecting residents, patrol officers, and estate administrators. Structured incident reporting, live patrol visibility, and targeted emergency alerts, wrapped in a shared production interface.",
-    tags: ["Community safety", "Incident reporting", "Patrol ops"],
+      "A community safety platform for residents, patrol officers, and estate administrators. It brings together structured incident reporting, live patrol visibility, and targeted emergency alerts in one shared interface.",
+    tags: ["Community safety", "Incident reporting", "Patrol dashboard"],
     accent: "gold",
   },
   {
@@ -69,7 +69,7 @@ export const PROJECTS = [
     repoUrl: "https://github.com/DirectorofWealth/Nspire.git",
     image: "/images/project_screenshots/nspire.png",
     summary:
-      "Quiet Words, a minimal quote machine for browsing and featuring a curated set of quotes. Built with React and DummyJSON, with a focused reading layout and instant 'feature this quote' interactions.",
+      "Nspire is a minimal quote machine for browsing and featuring a curated collection of quotes. Built with React and DummyJSON, it places the quote at the centre of a focused reading layout, with instant “Feature this quote” interactions.",
     tags: ["React", "DummyJSON", "Editorial UI"],
     accent: "blue",
   },
@@ -82,7 +82,7 @@ export const PROJECTS = [
     repoUrl: "https://github.com/DirectorofWealth/Haze.git",
     image: "/images/project_screenshots/haze.png",
     summary:
-      "A city weather app for discovering conditions anywhere. Search a city to see temperature, feels-like, wind, humidity, and cloud cover in a clean, glanceable layout.",
+      "A city weather app for viewing conditions anywhere. Search for a city to see its temperature, feels-like temperature, wind speed, humidity, and cloud cover in a clean, glanceable layout.",
     tags: ["Weather", "City search", "Open-Meteo"],
     accent: "emerald",
   },
@@ -93,16 +93,16 @@ export const STACK_GROUPS = [
     title: "Languages & frameworks",
     label: "Build",
     description:
-      "The tools I reach for to shape interfaces, APIs, and the layers between them.",
+      "The tools I use to build interfaces, APIs, and the services that connect them.",
     icon: "code",
     accent: "gold",
     items: ["JavaScript", "React.js", "Node.js", "Express.js", "Go"],
   },
   {
-    title: "Databases & BaaS",
+    title: "Databases & cloud services",
     label: "Store",
     description:
-      "Data modelling, persistence, and the backend services that keep products moving.",
+      "Database design, persistence, and managed backend services that keep applications reliable.",
     icon: "database",
     accent: "blue",
     items: ["PostgreSQL", "MongoDB", "Firebase"],
@@ -111,7 +111,7 @@ export const STACK_GROUPS = [
     title: "Cloud & deployment",
     label: "Ship",
     description:
-      "From a local build to a working URL—environments, hosting, and delivery.",
+      "From a local build to a live URL, covering environments, hosting, and deployment.",
     icon: "cloud",
     accent: "blue",
     items: ["AWS", "Vercel", "Netlify"],
@@ -149,11 +149,11 @@ export const EXPERIENCE = [
     type: "Independent",
     location: "Remote",
     summary:
-      "Independent product work: I scope the build, write the front end and APIs, model the data, and take it to production.",
+      "I scope, design, build, and ship independent products end to end, from the front end and APIs to the data model and production deployment.",
     bullets: [
-      "Built Beacon's incident reporting, patrol dashboard, and alert broadcast flows on React against a REST API with role-aware access.",
-      "Built Nspire's quote browsing and feature-one-quote interaction on React and DummyJSON, with a reading layout that keeps the quote first.",
-      "Built Haze's city search and weather dashboard on the Open-Meteo geocoding and forecast APIs.",
+      "Built Beacon’s incident reporting, patrol dashboard, and alert broadcast flows in React, backed by a role-based REST API.",
+      "Built Nspire’s quote-browsing experience and “Feature this quote” interaction in React and DummyJSON, keeping the quote at the centre of the reading layout.",
+      "Built Haze’s city search and weather dashboard using the Open-Meteo geocoding and forecast APIs.",
     ],
     tags: ["React", "Node.js", "Express", "Go", "PostgreSQL", "Firebase", "AWS"],
   },
@@ -166,9 +166,9 @@ export const EXPERIENCE = [
     type: "Internship",
     location: "Uyo, Nigeria",
     summary:
-      "Worked alongside other builders on practical software projects and the production workflows around them.",
+      "During my internship, I collaborated with other developers on practical software projects and learned how production workflows operate.",
     bullets: [
-      "Contributed to project work inside a technology hub and learned how features move from a local build to a deployed product.",
+      "Contributed to projects at a technology hub and learned how features move from a local build to a deployed product.",
     ],
     tags: ["JavaScript", "Git", "Team workflow"],
   },
@@ -184,14 +184,14 @@ export const NOW = {
   label: "Now",
   date: "December 2026",
   detail:
-    "This month I'm shipping a Go service for scheduling recurring jobs, digging into database indexing patterns, and looking for full-time product engineering roles.",
+    "This month, I am shipping a Go service for scheduling recurring jobs, studying database-indexing patterns, and searching for a full-time product-engineering role.",
 };
 
 export const FOCUS = [
   "Full-stack product engineering",
   "React interfaces",
-  "Node & Go APIs",
-  "Data modelling",
+  "Node.js & Go APIs",
+  "Database modelling",
 ];
 
 export const PROJECT_TYPES = [

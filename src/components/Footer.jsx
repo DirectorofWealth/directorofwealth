@@ -17,8 +17,8 @@ export default function Footer() {
           <div>
             <Logo />
             <p className="mt-4 max-w-xs text-sm leading-6 text-muted">
-              Full-stack software engineer building web products from Uyo, Nigeria
-              for teams and clients worldwide.
+              Full-stack software engineer building web products from Uyo,
+              Nigeria, for teams and clients worldwide.
             </p>
           </div>
 
@@ -76,9 +76,9 @@ export default function Footer() {
           </div>
         </div>
 
-        {/* <p className="mt-5 text-center font-mono text-[9px] uppercase tracking-[0.12em] text-muted">
-          Built with React, Tailwind CSS &amp; Vite
-        </p> */}
+        <p className="mt-5 text-center font-mono text-[9px] uppercase tracking-[0.12em] text-muted">
+          Built with React, Tailwind CSS, and Vite
+        </p>
       </div>
 
       <span

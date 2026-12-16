@@ -68,12 +68,12 @@ export default function Slideshow() {
       <div className="shell">
         <div className="flex flex-wrap items-end justify-between gap-4" data-reveal>
           <div>
-            <p className="mono-label gold-label text-[9px]">Slideshow — featured work</p>
+            <p className="mono-label gold-label text-[9px]">Featured work</p>
             <h2
               id="slideshow-heading"
               className="mt-2 text-xl font-semibold tracking-[-0.03em] text-ink sm:text-2xl"
             >
-              A closer look at the work.
+              A closer look at selected projects.
             </h2>
           </div>
 
@@ -214,7 +214,7 @@ export default function Slideshow() {
 
         <div className="mt-4 flex items-center justify-end">
           <span className="mono-label text-[9px]">
-            {paused ? "Paused" : "Auto-playing"}
+            {paused ? "Paused" : "Playing automatically"}
           </span>
         </div>
       </div>

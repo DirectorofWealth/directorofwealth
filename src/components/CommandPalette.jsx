@@ -71,7 +71,7 @@ export default function CommandPalette({ onClose }) {
     {
       id: "resume",
       group: "Actions",
-      label: "Open résumé / CV",
+      label: "Open résumé or CV",
       hint: "PDF",
       icon: FileText,
       run: () => window.open(SITE.resumeUrl, "_blank", "noopener,noreferrer"),

@@ -55,10 +55,10 @@ export default function Hero() {
           style={{ transitionDelay: "150ms" }}
         >
           <p className="max-w-2xl text-[15px] leading-7 text-muted sm:text-base">
-            Reverence is a full-stack engineer in Uyo, Nigeria. I work on the
-            parts a product needs to stay standing: a React interface, a Node or
-            Go API, the data model underneath, and the deploy that puts it in
-            front of people.
+            I&apos;m Reverence, a full-stack engineer in Uyo, Nigeria. I work
+            on the parts a product needs to hold up under real use: a React
+            interface, a Node.js or Go API, the data model underneath, and the
+            deployment that puts it in front of people.
           </p>
 
           <div className="flex flex-wrap gap-2.5 md:justify-self-end">
@@ -67,7 +67,7 @@ export default function Hero() {
               <ArrowDownRight size={15} strokeWidth={2} />
             </a>
             <a href="#about" className="btn btn-outline">
-              Read the background
+              View my background
               <ArrowUpRight size={15} strokeWidth={2} />
             </a>
           </div>
@@ -80,7 +80,7 @@ export default function Hero() {
         >
           <span className="mono-label text-[9px]">Scroll to explore</span>
           <span className="font-mono text-[10px] uppercase tracking-[0.12em] text-muted">
-            Shipped products
+            Selected projects
           </span>
         </div>
       </div>

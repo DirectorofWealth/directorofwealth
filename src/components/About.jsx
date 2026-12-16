@@ -8,35 +8,38 @@ export default function About() {
       <div className="shell">
         <SectionHeader
           number="02"
-          label="Background"
+          label="About me"
           title={
             <>
-              Who&apos;s{" "}
-              <span className="text-gradient-gold">building this.</span>
+              Hello, I&apos;m{" "}
+              <span className="text-gradient-gold">Reverence.</span>
             </>
           }
-          description="A computer science foundation, a working stack, and a bias toward the parts of a product that only show up under load."
+          description="My background combines a foundation in computer science, independent product work, and practical experience across the full stack."
         />
 
         <div className="mt-10 grid gap-10 md:grid-cols-[minmax(0,1.3fr)_minmax(0,0.7fr)] md:items-start md:gap-10 lg:grid-cols-[minmax(0,1.45fr)_minmax(0,0.55fr)] lg:gap-16">
           <div data-reveal>
             <p className="max-w-2xl text-2xl leading-[1.35] text-ink sm:text-[1.7rem] sm:leading-[1.4]">
-              I&apos;m Reverence — a full-stack engineer in Uyo, Nigeria. I care
-              about software that survives contact with real users, not just the
-              demo.
+              I&apos;m Reverence Anietie Etuk, a full-stack software engineer
+              based in Uyo, Nigeria. I build software that remains reliable,
+              responsive, and easy to use in real-world conditions — not just
+              in a demo.
             </p>
 
             <p className="mt-5 max-w-2xl text-sm leading-7 text-muted">
-              I studied Computer Science at the University of Uyo and interned at
-              Rad5 Tech Hub. Since then I&apos;ve worked independently, taking
-              products from a local repo to a live URL.
+              I studied computer science at the University of Uyo and completed
+              a software engineering internship at Rad5 Tech Hub. Since then, I
+              have worked independently, taking products from a local repository
+              to a live deployment.
             </p>
 
             <p className="mt-4 max-w-2xl text-sm leading-7 text-muted">
-              The work I enjoy most is the unglamorous middle: shaping an API to
-              match the screen, indexing a query that makes a page drag, catching
-              a state bug before it becomes a support ticket. I&apos;d rather
-              explain a decision than hide behind a framework.
+              My favourite part of the work is the practical middle ground:
+              shaping an API around a screen, optimising a slow query, and
+              fixing state bugs before they become support tickets. I would
+              rather explain a technical decision clearly than hide behind a
+              framework.
             </p>
 
             <div className="mt-10 border-t border-hairline pt-6">
@@ -75,7 +78,7 @@ export default function About() {
                 <Portrait />
               </div>
               <figcaption className="mt-2.5 font-mono text-[9px] uppercase tracking-[0.12em] text-muted">
-                Fig. 01 — Reverence Anietie Etuk · {SITE.shortLocation}
+                Portrait of Reverence Anietie Etuk · {SITE.shortLocation}
               </figcaption>
             </figure>
 

@@ -35,7 +35,7 @@ export default function Portrait({ className = "" }) {
             <span className="mono-label">{SITE.role}</span>
           </div>
           <span className="max-w-[15rem] text-xs leading-5 text-muted">
-            Portrait slot ready. Add your photo at{" "}
+            Portrait placeholder. Add your photo at{" "}
             <code className="font-mono text-[10px] text-gold-text">
               public/images/portrait.jpg
             </code>
