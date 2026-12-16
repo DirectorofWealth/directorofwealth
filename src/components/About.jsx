@@ -21,7 +21,7 @@ export default function About() {
         <div className="mt-10 grid gap-10 md:grid-cols-[minmax(0,1.3fr)_minmax(0,0.7fr)] md:items-start md:gap-10 lg:grid-cols-[minmax(0,1.45fr)_minmax(0,0.55fr)] lg:gap-16">
           <div data-reveal>
             <p className="max-w-2xl text-2xl leading-[1.35] text-ink sm:text-[1.7rem] sm:leading-[1.4]">
-              I&apos;m Reverence Anietie Etuk, a Full-Stack Software Engineer
+              A Full-Stack Software Engineer
               based in Uyo, Akwa Ibom State, Nigeria. I build software with a
               focus on reliability, performance, and usability beyond the
               development environment.
