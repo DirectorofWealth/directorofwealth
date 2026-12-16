@@ -15,31 +15,31 @@ export default function About() {
               <span className="text-gradient-gold">Reverence.</span>
             </>
           }
-          description="My background combines a foundation in computer science, independent product work, and practical experience across the full stack."
+          description="My background combines formal training in computer science with hands-on software development experience and independent product development."
         />
 
         <div className="mt-10 grid gap-10 md:grid-cols-[minmax(0,1.3fr)_minmax(0,0.7fr)] md:items-start md:gap-10 lg:grid-cols-[minmax(0,1.45fr)_minmax(0,0.55fr)] lg:gap-16">
           <div data-reveal>
             <p className="max-w-2xl text-2xl leading-[1.35] text-ink sm:text-[1.7rem] sm:leading-[1.4]">
-              I&apos;m Reverence Anietie Etuk, a full-stack software engineer
-              based in Uyo, Nigeria. I build software that remains reliable,
-              responsive, and easy to use in real-world conditions — not just
-              in a demo.
+              I&apos;m Reverence Anietie Etuk, a Full-Stack Software Engineer
+              based in Uyo, Akwa Ibom State, Nigeria. I build software with a
+              focus on reliability, performance, and usability beyond the
+              development environment.
             </p>
 
             <p className="mt-5 max-w-2xl text-sm leading-7 text-muted">
-              I studied computer science at the University of Uyo and completed
-              a software engineering internship at Rad5 Tech Hub. Since then, I
-              have worked independently, taking products from a local repository
-              to a live deployment.
+              I am pursuing a degree in Computer Science at the University of
+              Uyo and have completed an internship in software engineering at
+              Rad5 Tech Hub. I have since continued developing independent
+              projects, taking applications from initial development through
+              testing and deployment.
             </p>
 
             <p className="mt-4 max-w-2xl text-sm leading-7 text-muted">
-              My favourite part of the work is the practical middle ground:
-              shaping an API around a screen, optimising a slow query, and
-              fixing state bugs before they become support tickets. I would
-              rather explain a technical decision clearly than hide behind a
-              framework.
+              I particularly enjoy the engineering decisions that connect
+              frontend experiences with backend functionality: designing APIs
+              around application requirements, optimising database queries, and
+              resolving state-management issues before they affect users.
             </p>
 
             <div className="mt-10 border-t border-hairline pt-6">

@@ -23,7 +23,7 @@ export default function LocalClock({ className = "", showLabel = true }) {
   }, []);
 
   return (
-    <span className={className} title="Local time in Uyo, Nigeria">
+    <span className={className} title="Local time in Uyo, Akwa Ibom State, Nigeria">
       <span className="tabular-nums">{time}</span>
       {showLabel && <span className="ml-1">{SITE.timeZoneLabel}</span>}
     </span>

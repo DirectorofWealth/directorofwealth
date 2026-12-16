@@ -107,11 +107,11 @@ export default function Contact() {
           label="Contact"
           title={
             <>
-              Have a product to build or a{" "}
-              <span className="text-gradient-gold">team to join?</span>
+              Have a project in mind or an{" "}
+              <span className="text-gradient-gold">opportunity to discuss?</span>
             </>
           }
-          description="I'm available for full-time software engineering roles and freelance projects. Tell me what you're working on, and I'll get back to you soon."
+          description="I am open to full-time software engineering opportunities, freelance engagements, and meaningful collaborations. Feel free to reach out to discuss your project or opportunity."
         />
 
         <div className="mt-10 grid gap-6 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-10">
