@@ -1,3 +1,5 @@
+const CONTACT_EMAIL = "reverencewealth005@gmail.com";
+
 export const SITE = {
   name: "Reverence Anietie Etuk",
   firstName: "Reverence",
@@ -7,12 +9,14 @@ export const SITE = {
   shortLocation: "Uyo, NG",
   timeZone: "Africa/Lagos",
   timeZoneLabel: "WAT",
-  email: "reverencewealth005@gmail.com",
+  email: CONTACT_EMAIL,
   availability: "Open to Full-Time Roles & Freelance",
   availabilityShort: "Full-time & freelance",
   siteUrl: import.meta.env.VITE_SITE_URL || "https://directorofwealth.vercel.app",
   resumeUrl: import.meta.env.VITE_RESUME_URL || "/resume-placeholder.pdf",
-  contactEndpoint: import.meta.env.VITE_CONTACT_ENDPOINT || "",
+  contactEndpoint:
+    import.meta.env.VITE_CONTACT_ENDPOINT ||
+    `https://flowform.to/${CONTACT_EMAIL}`,
 };
 
 export const NAV = [

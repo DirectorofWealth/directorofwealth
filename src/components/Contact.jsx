@@ -42,8 +42,10 @@ export default function Contact() {
       "",
       form.message.trim(),
     ].join("\n");
+    const honeypot =
+      event.currentTarget.elements.namedItem("_gotcha")?.value || "";
 
-    if (!SITE.contactEndpoint) {
+    if (!SITE.contactEndpoint || SITE.contactEndpoint === "mailto") {
       setStatus("mailto");
       window.location.href = `mailto:${SITE.email}?subject=${encodeURIComponent(
         subject,
@@ -59,9 +61,26 @@ export default function Contact() {
           "Content-Type": "application/json",
           Accept: "application/json",
         },
-        body: JSON.stringify({ ...form, subject, body }),
+        body: JSON.stringify({
+          name: form.name.trim(),
+          email: form.email.trim(),
+          type: form.type,
+          message: form.message.trim(),
+          subject,
+          body,
+          _replyto: form.email.trim(),
+          _subject: subject,
+          _gotcha: honeypot,
+        }),
       });
-      if (!response.ok) throw new Error(`Request failed: ${response.status}`);
+      const result = await response.json().catch(() => null);
+      if (
+        !response.ok ||
+        result?.success === false ||
+        result?.ok === false
+      ) {
+        throw new Error(result?.message || `Request failed: ${response.status}`);
+      }
       setStatus("success");
       setForm(EMPTY_FORM);
     } catch {
@@ -229,6 +248,18 @@ export default function Contact() {
                 placeholder="A little context about the product, team, scope, or timeline…"
               />
             </label>
+
+            <div className="hidden" aria-hidden="true">
+              <label>
+                Leave this field empty
+                <input
+                  type="text"
+                  name="_gotcha"
+                  tabIndex={-1}
+                  autoComplete="off"
+                />
+              </label>
+            </div>
 
             <div className="mt-4 flex flex-col gap-3 border-t border-hairline pt-4 sm:flex-row sm:items-center sm:justify-between">
               <p className="max-w-[18rem] text-[11px] leading-5 text-muted">
