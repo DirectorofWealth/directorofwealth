@@ -4,6 +4,11 @@ import LocalClock from "./LocalClock";
 import Logo from "./Logo";
 import SocialLinks from "./SocialLinks";
 
+const FOOTER_COLUMNS = [
+  NAV.slice(0, Math.ceil(NAV.length / 2)),
+  NAV.slice(Math.ceil(NAV.length / 2)),
+];
+
 export default function Footer() {
   return (
     <footer className="relative overflow-hidden border-t border-hairline bg-surface/25">
@@ -21,16 +26,20 @@ export default function Footer() {
             <p className="mono-label gold-label text-[9px]">Navigate</p>
             <nav
               aria-label="Footer"
-              className="mt-3 grid grid-rows-2 gap-x-4 gap-y-2"
+              className="mt-3 grid grid-cols-2 gap-x-4"
             >
-              {NAV.map((item) => (
-                <a
-                  key={item.id}
-                  href={`#${item.id === "background" ? "about" : item.id}`}
-                  className="text-sm text-muted transition-colors hover:text-ink"
-                >
-                  {item.label}
-                </a>
+              {FOOTER_COLUMNS.map((column, columnIndex) => (
+                <div key={columnIndex} className="flex flex-col gap-2">
+                  {column.map((item) => (
+                    <a
+                      key={item.id}
+                      href={`#${item.id === "background" ? "about" : item.id}`}
+                      className="text-sm text-muted transition-colors hover:text-ink"
+                    >
+                      {item.label}
+                    </a>
+                  ))}
+                </div>
               ))}
             </nav>
           </div>
