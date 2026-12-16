@@ -10,7 +10,7 @@ export default function Portrait({ className = "" }) {
     <div className={`relative h-full w-full overflow-hidden bg-surface-muted ${className}`}>
       <div aria-hidden="true" className="absolute inset-0 bg-grid" />
 
-      {/* Only show the instructions when the photo is genuinely missing. */}
+      {/* Neutral fallback shown only if the portrait image fails to load. */}
       <div
         aria-hidden="true"
         className={`absolute inset-0 transition-opacity duration-500 ${
@@ -34,18 +34,10 @@ export default function Portrait({ className = "" }) {
             </span>
             <span className="mono-label">{SITE.role}</span>
           </div>
-          <span className="max-w-[15rem] text-xs leading-5 text-muted">
-            Portrait placeholder. Add your photo at{" "}
-            <code className="font-mono text-[10px] text-gold-text">
-              public/images/portrait.jpg
-            </code>
-            .
-          </span>
         </div>
 
         <div className="absolute inset-x-0 bottom-0 flex items-center justify-between px-5 pb-4">
           <span className="mono-label">{SITE.shortLocation}</span>
-          <span className="mono-label">Portrait / 01</span>
         </div>
       </div>
 

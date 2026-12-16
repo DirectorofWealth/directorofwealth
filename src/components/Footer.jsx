@@ -17,8 +17,9 @@ export default function Footer() {
           <div>
             <Logo />
             <p className="mt-4 max-w-xs text-sm leading-6 text-muted">
-              Full-stack software engineer building web products from Uyo,
-              Nigeria, for teams and clients worldwide.
+              Full-Stack Software Engineer based in Uyo, Akwa Ibom State,
+              Nigeria, building web applications for teams and clients
+              worldwide.
             </p>
           </div>
 

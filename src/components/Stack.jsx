@@ -27,11 +27,11 @@ export default function Stack() {
           data-reveal
         >
           <h2 className="max-w-2xl text-3xl font-semibold leading-[1.08] text-ink sm:text-4xl">
-            The toolkit, <span className="text-gradient-gold">by layer.</span>
+            Technologies <span className="text-gradient-gold">across the stack.</span>
           </h2>
           <p className="max-w-md text-sm leading-6 text-muted md:justify-self-end">
-            What I reach for when a product moves from an idea to something people
-            can use.
+            The technologies I use to design, develop, and deploy web
+            applications.
           </p>
         </div>
 
@@ -66,6 +66,11 @@ export default function Stack() {
                 <p className="mt-2 text-sm leading-6 text-muted">
                   {group.description}
                 </p>
+                {group.note && (
+                  <p className="mt-3 text-xs leading-5 text-muted">
+                    {group.note}
+                  </p>
+                )}
 
                 <div className="mt-4 flex flex-wrap gap-1.5">
                   {group.items.map((item) => (

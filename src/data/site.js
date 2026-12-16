@@ -4,15 +4,18 @@ export const SITE = {
   name: "Reverence Anietie Etuk",
   firstName: "Reverence",
   handle: "DirectorOfWealth",
-  role: "Software Engineer",
+  role: "Full-Stack Software Engineer",
   location: "Uyo, Akwa Ibom State, Nigeria",
   shortLocation: "Uyo, NG",
   timeZone: "Africa/Lagos",
   timeZoneLabel: "WAT",
   email: CONTACT_EMAIL,
-  availability: "Open to full-time roles and freelance projects",
-  availabilityShort: "Full-time roles & freelance projects",
+  availability:
+    "Open to full-time software engineering opportunities and freelance engagements",
+  availabilityShort: "Full-time opportunities & freelance engagements",
   siteUrl: import.meta.env.VITE_SITE_URL || "https://directorofwealth.vercel.app",
+  // TODO: Replace the placeholder résumé PDF with Reverence's current résumé
+  // before production release. Do not link a fabricated résumé.
   resumeUrl: import.meta.env.VITE_RESUME_URL || "/resume-placeholder.pdf",
   contactEndpoint:
     import.meta.env.VITE_CONTACT_ENDPOINT ||
@@ -56,21 +59,21 @@ export const PROJECTS = [
     repoUrl: "https://github.com/DirectorofWealth/Beacon.git",
     image: "/images/project_screenshots/beacon.png",
     summary:
-      "A community safety platform for residents, patrol officers, and estate administrators. It brings together structured incident reporting, live patrol visibility, and targeted emergency alerts in one shared interface.",
+      "Beacon is a community safety platform designed for residents, patrol officers, and estate administrators. It centralises incident reporting, patrol visibility, and targeted emergency notifications to support coordinated neighbourhood safety management.",
     tags: ["Community safety", "Incident reporting", "Patrol dashboard"],
     accent: "gold",
   },
   {
     id: "02",
     name: "Nspire",
-    kicker: "Quote machine",
+    kicker: "Quote discovery",
     platform: "Vercel",
     liveUrl: "https://nspire-zeta.vercel.app/",
     repoUrl: "https://github.com/DirectorofWealth/Nspire.git",
     image: "/images/project_screenshots/nspire.png",
     summary:
-      "Nspire is a minimal quote machine for browsing and featuring a curated collection of quotes. Built with React and DummyJSON, it places the quote at the centre of a focused reading layout, with instant “Feature this quote” interactions.",
-    tags: ["React", "DummyJSON", "Editorial UI"],
+      "Nspire is a minimalist quote-discovery application that allows users to browse and highlight selected quotes. Built with React and the DummyJSON API, it provides a focused reading experience with interactive quote-selection features.",
+    tags: ["React", "DummyJSON", "Quote discovery"],
     accent: "blue",
   },
   {
@@ -82,27 +85,29 @@ export const PROJECTS = [
     repoUrl: "https://github.com/DirectorofWealth/Haze.git",
     image: "/images/project_screenshots/haze.png",
     summary:
-      "A city weather app for viewing conditions anywhere. Search for a city to see its temperature, feels-like temperature, wind speed, humidity, and cloud cover in a clean, glanceable layout.",
-    tags: ["Weather", "City search", "Open-Meteo"],
+      "Haze is a weather dashboard that enables users to retrieve current weather information for different locations. It integrates the Open-Meteo geocoding and forecast APIs to display temperature, feels-like temperature, wind speed, humidity, and cloud cover.",
+    tags: ["Open-Meteo", "Geocoding", "Forecast API"],
     accent: "emerald",
   },
 ];
 
 export const STACK_GROUPS = [
   {
-    title: "Languages & frameworks",
+    title: "Languages, frontend & backend",
     label: "Build",
     description:
-      "The tools I use to build interfaces, APIs, and the services that connect them.",
+      "JavaScript and Go for application logic, React for interfaces, and Node.js with Express.js for backend services.",
+    note: "React is my primary frontend technology. Node.js, Express.js, and Go are areas I am actively developing.",
     icon: "code",
     accent: "gold",
-    items: ["JavaScript", "React.js", "Node.js", "Express.js", "Go"],
+    items: ["JavaScript", "Go", "React", "Node.js", "Express.js"],
   },
   {
     title: "Databases & cloud services",
     label: "Store",
     description:
-      "Database design, persistence, and managed backend services that keep applications reliable.",
+      "PostgreSQL and MongoDB for relational and document data, with Firebase providing managed backend services.",
+    note: "PostgreSQL and Firebase reflect practical project experience.",
     icon: "database",
     accent: "blue",
     items: ["PostgreSQL", "MongoDB", "Firebase"],
@@ -142,20 +147,22 @@ export const SOCIALS = [
 export const EXPERIENCE = [
   {
     id: "01",
-    role: "Independent Full-Stack Engineer",
+    role: "Independent Full-Stack Software Engineer",
     org: "Freelance & personal products",
     period: "Present",
     status: "Current",
     type: "Independent",
     location: "Remote",
     summary:
-      "I scope, design, build, and ship independent products end to end, from the front end and APIs to the data model and production deployment.",
+      "I independently manage the development lifecycle of selected projects, covering requirements analysis, interface development, API integration, data modelling, testing, and deployment.",
     bullets: [
-      "Built Beacon’s incident reporting, patrol dashboard, and alert broadcast flows in React, backed by a role-based REST API.",
-      "Built Nspire’s quote-browsing experience and “Feature this quote” interaction in React and DummyJSON, keeping the quote at the centre of the reading layout.",
-      "Built Haze’s city search and weather dashboard using the Open-Meteo geocoding and forecast APIs.",
+      "Researched, designed, and developed Beacon, a community safety application, from initial requirements through testing and deployment. Integrated an existing backend API originally developed by a Senior Software Engineer and implemented JWT-based authentication and role-based authorisation workflows across resident, patrol-officer, and administrator roles.",
+      "Delivered role-specific workflows for incident reporting and status updates, patrol checkpoints, and targeted alerts through a centralised API client.",
+      "Developed Nspire, a quote-discovery application using React and the DummyJSON API, featuring interactive quote browsing and a dedicated quote-highlighting functionality.",
+      "Developed Haze, a weather dashboard that integrates Open-Meteo’s geocoding and weather forecast APIs to retrieve and display location-specific weather information.",
+      "[Add verified project outcome or measurable impact]",
     ],
-    tags: ["React", "Node.js", "Express", "Go", "PostgreSQL", "Firebase", "AWS"],
+    tags: ["React", "REST APIs", "JWT authentication", "PostgreSQL", "Firebase"],
   },
   {
     id: "02",
@@ -164,18 +171,16 @@ export const EXPERIENCE = [
     period: "Completed",
     status: "Completed",
     type: "Internship",
-    location: "Uyo, Nigeria",
+    location: "Uyo, Akwa Ibom State, Nigeria",
     summary:
-      "During my internship, I collaborated with other developers on practical software projects and learned how production workflows operate.",
-    bullets: [
-      "Contributed to projects at a technology hub and learned how features move from a local build to a deployed product.",
-    ],
-    tags: ["JavaScript", "Git", "Team workflow"],
+      "Collaborated with fellow developers on practical software projects while gaining exposure to software development workflows, version control, and collaborative engineering practices.",
+    bullets: [],
+    tags: ["JavaScript", "Git", "Team collaboration"],
   },
 ];
 
 export const EDUCATION = {
-  degree: "B.Sc. Computer Science",
+  degree: "B.Sc. Computer Science — in progress",
   school: "University of Uyo",
   location: "Uyo, Akwa Ibom State, Nigeria",
 };
@@ -184,19 +189,19 @@ export const NOW = {
   label: "Now",
   date: "December 2026",
   detail:
-    "This month, I am shipping a Go service for scheduling recurring jobs, studying database-indexing patterns, and searching for a full-time product-engineering role.",
+    "I am currently developing a Go-based service for scheduling recurring jobs, deepening my understanding of database indexing and query optimisation, and exploring full-time opportunities in software engineering.",
 };
 
 export const FOCUS = [
-  "Full-stack product engineering",
   "React interfaces",
-  "Node.js & Go APIs",
+  "PostgreSQL and Firebase",
+  "API development",
   "Database modelling",
 ];
 
 export const PROJECT_TYPES = [
-  "Full-time role",
-  "Freelance project",
+  "Full-time opportunity",
+  "Freelance engagement",
   "Collaboration",
   "Something else",
 ];

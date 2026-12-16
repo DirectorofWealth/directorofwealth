@@ -4,8 +4,8 @@ import { SITE } from "../data/site";
 const INDEX = [
   { label: "Portfolio", value: "2026" },
   { label: "Name", value: "Reverence Anietie Etuk" },
-  { label: "Practice", value: "Full-stack engineer" },
-  { label: "Based", value: "Uyo, Nigeria" },
+  { label: "Practice", value: "Full-Stack Software Engineer" },
+  { label: "Based", value: "Uyo, Akwa Ibom State, Nigeria" },
 ];
 
 export default function Hero() {
@@ -41,12 +41,14 @@ export default function Hero() {
         </dl>
 
         <h1
-          className="mt-12 max-w-[16ch] text-[clamp(2.8rem,8.4vw,6rem)] font-semibold leading-[0.94] tracking-[-0.05em] text-ink"
+          className="mt-12 max-w-[26ch] text-[clamp(2.8rem,8.4vw,6rem)] font-semibold leading-[0.94] tracking-[-0.05em] text-ink"
           data-reveal
           style={{ transitionDelay: "80ms" }}
         >
-          <span className="sr-only">{SITE.name} — </span>I build the interface,
-          the API, and <span className="text-gradient-gold">the deploy.</span>
+          <span className="sr-only">{SITE.name} — </span>I build user
+          interfaces, backend APIs, and{" "}
+          <span className="text-gradient-gold">deployment pipelines</span> for
+          real-world applications.
         </h1>
 
         <div
@@ -55,10 +57,10 @@ export default function Hero() {
           style={{ transitionDelay: "150ms" }}
         >
           <p className="max-w-2xl text-[15px] leading-7 text-muted sm:text-base">
-            I&apos;m Reverence, a full-stack engineer in Uyo, Nigeria. I work
-            on the parts a product needs to hold up under real use: a React
-            interface, a Node.js or Go API, the data model underneath, and the
-            deployment that puts it in front of people.
+            I&apos;m Reverence, a Full-Stack Software Engineer based in Uyo,
+            Nigeria. I build the core components of web applications, from
+            responsive React interfaces and backend APIs to database
+            architecture and application deployment.
           </p>
 
           <div className="flex flex-wrap gap-2.5 md:justify-self-end">

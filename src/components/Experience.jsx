@@ -13,10 +13,11 @@ export default function Experience() {
           label="Experience"
           title={
             <>
-              A working <span className="text-gradient-gold">history.</span>
+              Professional{" "}
+              <span className="text-gradient-gold">experience.</span>
             </>
           }
-          description="Independent product work and a software engineering internship at Rad5 Tech Hub. The projects featured on this page grew out of that work."
+          description="My experience includes independent software development and a software engineering internship at Rad5 Tech Hub, where I developed practical skills through collaborative projects and hands-on engineering work."
         />
 
         <div className="mt-6 flex justify-end" data-reveal>
