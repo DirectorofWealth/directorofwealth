@@ -21,7 +21,7 @@ export default function Footer() {
             <p className="mono-label gold-label text-[9px]">Navigate</p>
             <nav
               aria-label="Footer"
-              className="mt-3 grid grid-flow-col grid-rows-2 gap-x-4 gap-y-2"
+              className="mt-3 grid grid-rows-2 gap-x-4 gap-y-2"
             >
               {NAV.map((item) => (
                 <a
