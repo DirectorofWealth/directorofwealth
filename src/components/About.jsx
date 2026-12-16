@@ -18,7 +18,7 @@ export default function About() {
           description="A computer science foundation, a working stack, and a bias toward the parts of a product that only show up under load."
         />
 
-        <div className="mt-10 grid gap-10 lg:grid-cols-[minmax(0,1.45fr)_minmax(0,0.55fr)] lg:gap-16">
+        <div className="mt-10 grid gap-10 md:grid-cols-[minmax(0,1.3fr)_minmax(0,0.7fr)] md:items-start md:gap-10 lg:grid-cols-[minmax(0,1.45fr)_minmax(0,0.55fr)] lg:gap-16">
           <div data-reveal>
             <p className="max-w-2xl text-2xl leading-[1.35] text-ink sm:text-[1.7rem] sm:leading-[1.4]">
               I&apos;m Reverence — a full-stack engineer in Uyo, Nigeria. I care
@@ -66,7 +66,7 @@ export default function About() {
           </div>
 
           <div
-            className="space-y-4 lg:sticky lg:top-24 lg:self-start"
+            className="space-y-4 md:sticky md:top-24 md:self-start"
             data-reveal
             style={{ transitionDelay: "80ms" }}
           >

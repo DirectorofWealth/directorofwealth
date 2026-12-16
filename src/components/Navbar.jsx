@@ -92,9 +92,14 @@ export default function Navbar({
                   key={item.id}
                   ref={backgroundRef}
                   className="relative"
-                  onMouseEnter={() => setBackgroundOpen(true)}
-                  onMouseLeave={() => {
-                    if (!backgroundRef.current?.contains(document.activeElement)) {
+                  onPointerEnter={(event) => {
+                    if (event.pointerType === "mouse") setBackgroundOpen(true);
+                  }}
+                  onPointerLeave={(event) => {
+                    if (
+                      event.pointerType === "mouse" &&
+                      !backgroundRef.current?.contains(document.activeElement)
+                    ) {
                       setBackgroundOpen(false);
                     }
                   }}
