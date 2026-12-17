@@ -41,7 +41,7 @@ export default function Hero() {
         </dl>
 
         <h1
-          className="mt-12 max-w-[26ch] text-[clamp(2.8rem,8.4vw,6rem)] font-semibold leading-[0.94] tracking-[-0.05em] text-ink"
+          className="mt-12 max-w-[26ch] text-[clamp(2rem,6.5vw,4rem)] font-semibold leading-[0.94] tracking-[-0.05em] text-ink"
           data-reveal
           style={{ transitionDelay: "80ms" }}
         >
@@ -56,7 +56,7 @@ export default function Hero() {
           data-reveal
           style={{ transitionDelay: "150ms" }}
         >
-          <p className="max-w-2xl text-[15px] leading-7 text-muted sm:text-base">
+          <p className="max-w-2xl text-[15px] leading-5 text-muted sm:text-base">
             I&apos;m Reverence, a Full-Stack Software Engineer based in Uyo,
             Nigeria. I build the core components of web applications, from
             responsive React interfaces and backend APIs to database
