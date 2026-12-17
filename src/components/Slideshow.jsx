@@ -214,7 +214,7 @@ export default function Slideshow() {
 
         <div className="mt-4 flex items-center justify-end">
           <span className="mono-label text-[9px]">
-            {paused ? "Paused" : "Playing automatically"}
+            {paused ? "Paused" : "Press the pause button to stop the slideshow"}
           </span>
         </div>
       </div>
