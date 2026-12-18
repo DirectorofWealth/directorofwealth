@@ -160,7 +160,7 @@ export const EXPERIENCE = [
       "Delivered role-specific workflows for incident reporting and status updates, patrol checkpoints, and targeted alerts through a centralised API client.",
       "Developed Nspire, a quote-discovery application using React and the DummyJSON API, featuring interactive quote browsing and a dedicated quote-highlighting functionality.",
       "Developed Haze, a weather dashboard that integrates Open-Meteo’s geocoding and weather forecast APIs to retrieve and display location-specific weather information.",
-      "[Add verified project outcome or measurable impact]",
+      // "[Add verified project outcome or measurable impact]",
     ],
     tags: ["React", "REST APIs", "JWT authentication", "PostgreSQL", "Firebase"],
   },
